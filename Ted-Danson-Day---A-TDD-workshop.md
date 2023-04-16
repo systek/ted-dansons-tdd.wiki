@@ -1,4 +1,3 @@
-# Ted Danson Day - a TDD workshop
 
 Hurdal 28.04.23
 
